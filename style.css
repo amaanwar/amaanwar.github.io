@@ -1,27 +1,15 @@
 
-
-/* =========================================
-   COLORS & TYPOGRAPHY
-========================================= */
-
 :root {
-
-  --bg: #fcf8f5;
+  --bg: #fcf9f6;
   --ink: #171717;
-  --accent: #123c70;
+  --navy: #123c70;
   --muted: #344b60;
-  --line: #d0cecd;
-
-  --display-font: "Cormorant Garamond", Georgia, serif;
-  --body-font: "Libre Baskerville", Georgia, serif;
-  --label-font: "Inter", Arial, sans-serif;
-
+  --line: #cecece;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Arial, Helvetica, sans-serif;
 }
 
-
-/* =========================================
-   GLOBAL STYLES
-========================================= */
+/* GLOBAL */
 
 * {
   box-sizing: border-box;
@@ -35,7 +23,8 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--body-font);
+  font-family: var(--serif);
+  -webkit-font-smoothing: antialiased;
 }
 
 a {
@@ -45,165 +34,152 @@ a {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 5px;
+  outline: 2px solid var(--navy);
+  outline-offset: 4px;
 }
 
 .container {
-  width: min(1368px, calc(100% - 11%));
+  width: calc(100% - 168px);
+  max-width: 1368px;
   margin-inline: auto;
 }
 
-
-/* =========================================
-   HEADER & NAVIGATION
-========================================= */
+/* HEADER */
 
 .site-header {
   border-bottom: 1px solid var(--line);
 }
 
 .nav {
-  min-height: 82px;
+  height: 82px;
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   gap: 24px;
 }
 
 .brand {
-  font-family: var(--display-font);
-  font-size: 3rem;
-  font-weight: 600;
+  margin-top: 15px;
+  font-family: var(--serif);
+  font-size: 42px;
+  font-weight: 400;
   line-height: 1;
-  letter-spacing: -0.035em;
+  letter-spacing: -1.8px;
   white-space: nowrap;
 }
 
 .dot {
-  color: var(--accent);
+  color: var(--navy);
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: clamp(20px, 3.2vw, 48px);
+  gap: 48px;
+  padding-top: 28px;
 }
 
 .nav-links a {
-  font-family: var(--body-font);
-  font-size: 1.05rem;
-  letter-spacing: -0.025em;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.6px;
 }
 
 .nav-links a:hover,
 .footer a:hover {
-  color: var(--accent);
+  color: var(--navy);
 }
 
 .menu-toggle {
   display: none;
 }
 
-
-/* =========================================
-   HERO SECTION
-========================================= */
+/* HERO */
 
 .hero {
-  padding: 42px 0 44px;
-  min-height: 501px;
+  height: 502px;
+  padding: 38px 0 0;
 }
 
 .hero h1 {
-  font-family: var(--display-font);
-  font-size: clamp(3.5rem, 5.25vw, 5.3rem);
-  font-weight: 600;
-  line-height: 0.86;
-  letter-spacing: -0.035em;
-  margin: 0 0 27px;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 1.035;
+  letter-spacing: -2.3px;
 }
 
 .hero h1 em {
-  font-family: var(--display-font);
+  color: var(--navy);
   font-style: italic;
-  font-weight: 500;
-  color: var(--accent);
+  font-weight: 400;
 }
-
-
-/* =========================================
-   INTRODUCTION
-========================================= */
 
 .intro {
-  max-width: 810px;
-  font-family: var(--body-font);
-  font-size: clamp(1rem, 1.28vw, 1.3rem);
-  line-height: 1.4;
-  letter-spacing: -0.025em;
-  margin: 24px 0;
+  max-width: 800px;
+  margin: 20px 0 0;
+  font-family: var(--serif);
+  font-size: 22.5px;
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: -0.2px;
 }
 
-
-/* =========================================
-   HERO LINKS
-========================================= */
+/* HERO LINKS */
 
 .hero-links {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 74px;
+  margin-top: 24px;
 }
 
 .text-link {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  width: max-content;
-
-  font-family: var(--body-font);
-  font-size: 1.15rem;
-  letter-spacing: -0.025em;
-
-  border-bottom: 1px solid #7d7d7d;
-  padding-bottom: 8px;
-}
-
-.text-link:hover {
-  color: var(--accent);
-  border-color: var(--accent);
+  gap: 9px;
+  width: fit-content;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #888;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
 }
 
 .primary-link {
-  color: var(--accent);
-  border-color: var(--accent);
+  color: var(--navy);
+  border-bottom-color: var(--navy);
 }
 
+.text-link:hover {
+  color: var(--navy);
+  border-bottom-color: var(--navy);
+}
 
-/* =========================================
-   SELECTED WORK
-========================================= */
+/* SELECTED WORK */
 
 .selected-work {
   border-top: 1px solid var(--line);
-  padding-top: 29px;
+  padding-top: 30px;
 }
 
 .selected-work h2 {
-  font-family: var(--label-font);
-  font-size: 0.9rem;
-  font-weight: 500;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
   margin: 0 0 22px;
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 4px;
+  text-transform: uppercase;
 }
 
-
-/* =========================================
-   PROJECT GRID
-========================================= */
+/* WORK GRID */
 
 .work-grid {
   display: grid;
@@ -226,11 +202,6 @@ button:focus-visible {
   padding-right: 0;
 }
 
-
-/* =========================================
-   PROJECT IMAGES
-========================================= */
-
 .work-item img {
   display: block;
   width: 100%;
@@ -238,132 +209,132 @@ button:focus-visible {
   object-fit: cover;
 }
 
-
-/* =========================================
-   PROJECT TITLES
-========================================= */
+/* PROJECT TITLES */
 
 .work-item h3 {
-  font-family: var(--display-font);
-  font-size: clamp(1.9rem, 2.5vw, 2.5rem);
-  font-weight: 600;
-  line-height: 0.95;
-  letter-spacing: -0.035em;
-  margin: 14px 0 13px;
+  margin: 14px 0;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.9px;
 }
 
+/* PROJECT LABELS */
+
 .work-meta {
-  font-family: var(--label-font);
-  font-size: 0.8rem;
-  font-weight: 400;
-  letter-spacing: 0.19em;
-  line-height: 1.5;
-  text-transform: uppercase;
+  margin: 0 0 12px;
   color: var(--muted);
-  margin: 0 0 9px;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 2.7px;
+  text-transform: uppercase;
 }
 
 .work-meta span {
-  margin-inline: 4px;
+  margin: 0 5px;
 }
 
-
-/* =========================================
-   PROJECT ARROWS
-========================================= */
+/* PROJECT ARROWS */
 
 .work-arrow {
   display: block;
-  font: 2rem/1 Georgia, serif;
-  color: var(--accent);
+  width: fit-content;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 32px;
+  line-height: 1;
   transition: transform 0.2s ease;
 }
 
 .work-item:hover .work-arrow {
-  transform: translateX(7px);
+  transform: translateX(6px);
 }
 
 .work-item:hover h3 {
-  color: var(--accent);
+  color: var(--navy);
 }
 
-
-/* =========================================
-   WRITING SECTION
-========================================= */
+/* WRITING */
 
 .bottom-links {
   padding: 85px 0 55px;
 }
 
 .bottom-links .text-link {
-  font-size: 1.15rem;
+  font-size: 19px;
 }
 
-
-/* =========================================
-   FOOTER
-========================================= */
+/* FOOTER */
 
 .footer {
-  border-top: 1px solid var(--line);
-  padding: 24px 0 30px;
-
   display: flex;
   justify-content: space-between;
-  gap: 20px;
-
+  align-items: center;
+  gap: 24px;
+  border-top: 1px solid var(--line);
+  padding: 24px 0 30px;
   color: #555;
-  font-size: 1rem;
+  font-size: 15px;
 }
 
 .footer-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 24px;
+  gap: 25px;
 }
 
+/* TABLET */
 
-/* =========================================
-   TABLET RESPONSIVE DESIGN
-========================================= */
-
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
 
   .container {
-    width: calc(100% - 64px);
+    width: calc(100% - 80px);
   }
 
   .nav-links {
-    gap: 18px;
+    gap: 24px;
   }
 
   .nav-links a {
-    font-size: 0.85rem;
+    font-size: 18px;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 480px;
+    padding-bottom: 50px;
+  }
+
+  .hero h1 {
+    font-size: clamp(43px, 5.2vw, 64px);
+  }
+
+  .intro {
+    font-size: 20px;
   }
 
   .work-item {
-    padding-right: 20px;
+    padding-right: 22px;
   }
 
   .work-item + .work-item {
-    padding-left: 20px;
+    padding-left: 22px;
   }
 
-  .work-item img {
-    height: 130px;
+  .work-item h3 {
+    font-size: 25px;
   }
 
   .work-meta {
-    font-size: 0.72rem;
+    font-size: 11px;
+    letter-spacing: 1.6px;
   }
-
 }
 
-
-/* =========================================
-   MOBILE RESPONSIVE DESIGN
-========================================= */
+/* MOBILE */
 
 @media (max-width: 680px) {
 
@@ -372,22 +343,25 @@ button:focus-visible {
   }
 
   .nav {
+    height: auto;
     min-height: 70px;
     flex-wrap: wrap;
+    align-items: center;
   }
 
   .brand {
-    font-size: 2.4rem;
+    margin-top: 0;
+    font-size: 33px;
   }
 
   .menu-toggle {
     display: block;
-    background: none;
+    padding: 7px 12px;
+    background: transparent;
     border: 1px solid var(--line);
     border-radius: 3px;
-    padding: 7px 12px;
     color: var(--ink);
-    font: 1rem Georgia, serif;
+    font: 16px var(--serif);
     cursor: pointer;
   }
 
@@ -396,22 +370,28 @@ button:focus-visible {
     flex-basis: 100%;
     flex-direction: column;
     align-items: flex-start;
-    gap: 16px;
-    padding-bottom: 20px;
+    gap: 18px;
+    padding: 0 0 20px;
   }
 
   .nav-links.open {
     display: flex;
   }
 
+  .nav-links a {
+    font-size: 19px;
+  }
+
   .hero {
-    padding: 55px 0;
+    height: auto;
     min-height: 0;
+    padding: 48px 0 55px;
   }
 
   .hero h1 {
-    font-size: clamp(3rem, 10vw, 4.4rem);
-    line-height: 0.98;
+    font-size: clamp(37px, 9vw, 52px);
+    line-height: 1.08;
+    letter-spacing: -1.3px;
   }
 
   .hero h1 br {
@@ -419,16 +399,28 @@ button:focus-visible {
   }
 
   .intro {
-    font-size: 1rem;
-    line-height: 1.6;
+    max-width: 100%;
+    margin-top: 24px;
+    font-size: 17px;
+    line-height: 1.45;
   }
 
   .hero-links {
-    gap: 26px;
+    gap: 24px;
+    margin-top: 27px;
   }
 
   .text-link {
-    font-size: 1rem;
+    font-size: 19px;
+  }
+
+  .selected-work {
+    padding-top: 25px;
+  }
+
+  .selected-work h2 {
+    font-size: 13px;
+    letter-spacing: 3px;
   }
 
   .work-grid {
@@ -450,26 +442,33 @@ button:focus-visible {
 
   .work-item img {
     height: auto;
-    aspect-ratio: 2.6 / 1;
+    aspect-ratio: 2.75 / 1;
+    object-fit: cover;
   }
 
   .work-item h3 {
-    font-size: 2.2rem;
+    font-size: 28px;
+  }
+
+  .work-meta {
+    font-size: 11px;
+    letter-spacing: 1.8px;
+  }
+
+  .bottom-links {
+    padding: 60px 0 40px;
   }
 
   .footer {
     flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
   }
-
 }
 
-
-/* =========================================
-   ACCESSIBILITY
-========================================= */
+/* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
-
   html {
     scroll-behavior: auto;
   }
@@ -477,5 +476,4 @@ button:focus-visible {
   .work-arrow {
     transition: none;
   }
-
 }
