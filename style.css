@@ -477,3 +477,68 @@ button:focus-visible {
     transition: none;
   }
 }
+
+
+/* REFINED TYPOGRAPHY */
+
+/* Website name */
+.brand {
+  font-size: 39px;
+  letter-spacing: 0.2px;
+  word-spacing: 7px;
+}
+
+/* Navigation */
+.nav-links a {
+  font-size: 20px;
+}
+
+/* Main headline */
+.hero h1 {
+  font-size: 60px;
+  letter-spacing: -1.8px;
+}
+
+/* Introduction */
+.intro {
+  font-size: 21px;
+  line-height: 1.3;
+}
+
+/* Hero links */
+.text-link {
+  font-size: 23px;
+}
+
+/* Project titles */
+.work-item h3 {
+  font-size: 28px;
+}
+
+/* Project labels */
+.work-meta {
+  font-size: 13px;
+}
+
+/* Keep typography responsive */
+@media (max-width: 680px) {
+  .brand {
+    font-size: 31px;
+  }
+
+  .hero h1 {
+    font-size: clamp(35px, 8.5vw, 48px);
+  }
+
+  .intro {
+    font-size: 16px;
+  }
+
+  .text-link {
+    font-size: 18px;
+  }
+
+  .work-item h3 {
+    font-size: 26px;
+  }
+}
