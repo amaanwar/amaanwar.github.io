@@ -490,3 +490,18 @@ button:focus-visible {
     transition: none;
   }
 }
+
+/* SECOND ROW OF SELECTED WORK */
+
+@media (min-width: 681px) {
+  .work-item:nth-child(3n + 1) {
+    border-left: none;
+    padding-left: 0;
+  }
+
+  .work-item:nth-child(n + 4) {
+    margin-top: 45px;
+    padding-top: 30px;
+    border-top: 1px solid var(--line);
+  }
+}
