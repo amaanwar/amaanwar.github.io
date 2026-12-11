@@ -188,9 +188,7 @@ button:focus-visible {
   text-transform: uppercase;
 }
 
-/* ==========================================
-   WORK GRID — THREE COLUMNS
-========================================== */
+/* WORK GRID */
 
 .work-grid {
   display: grid;
@@ -199,35 +197,25 @@ button:focus-visible {
   row-gap: 48px;
 }
 
-/* PROJECT CARDS */
-
 .work-item {
   display: block;
   min-width: 0;
   padding-right: 40px;
 }
 
-/* Vertical separators within each row */
-
 .work-item:not(:nth-child(3n + 1)) {
   border-left: 1px solid var(--line);
   padding-left: 43px;
 }
 
-/* Last card of each row */
-
 .work-item:nth-child(3n) {
   padding-right: 0;
 }
-
-/* Horizontal separator for second row onward */
 
 .work-item:nth-child(n + 4) {
   border-top: 1px solid var(--line);
   padding-top: 35px;
 }
-
-/* PROJECT IMAGES */
 
 .work-item img {
   display: block;
@@ -294,6 +282,95 @@ button:focus-visible {
   font-size: 19px;
 }
 
+/* ==========================================
+   RESEARCH DETAIL PAGES
+========================================== */
+
+.research-article {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 65px 0 110px;
+}
+
+.research-back {
+  display: inline-block;
+  margin-bottom: 55px;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 17px;
+}
+
+.research-back:hover {
+  text-decoration: underline;
+}
+
+.research-eyebrow {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  line-height: 1.5;
+}
+
+.research-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -1.6px;
+}
+
+.research-subtitle {
+  margin: 25px 0 40px;
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.research-subtitle span {
+  margin: 0 7px;
+}
+
+.research-figure {
+  margin: 0 0 65px;
+}
+
+.research-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: cover;
+}
+
+.research-section {
+  margin-bottom: 52px;
+}
+
+.research-section h2 {
+  margin: 0 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--serif);
+  font-size: 29px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+}
+
+.research-section p {
+  margin: 0 0 20px;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: -0.1px;
+}
+
 /* FOOTER */
 
 .footer {
@@ -313,9 +390,7 @@ button:focus-visible {
   gap: 25px;
 }
 
-/* ==========================================
-   TABLET
-========================================== */
+/* TABLET */
 
 @media (max-width: 1100px) {
 
@@ -345,14 +420,10 @@ button:focus-visible {
     font-size: 19px;
   }
 
-  /* Two-column project layout */
-
   .work-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     row-gap: 40px;
   }
-
-  /* Reset desktop borders */
 
   .work-item,
   .work-item:not(:nth-child(3n + 1)),
@@ -362,20 +433,14 @@ button:focus-visible {
     border: 0;
   }
 
-  /* Left column */
-
   .work-item:nth-child(odd) {
     padding-right: 22px;
   }
-
-  /* Right column */
 
   .work-item:nth-child(even) {
     border-left: 1px solid var(--line);
     padding-left: 22px;
   }
-
-  /* Second row onward */
 
   .work-item:nth-child(n + 3) {
     border-top: 1px solid var(--line);
@@ -390,11 +455,18 @@ button:focus-visible {
     font-size: 11px;
     letter-spacing: 1.6px;
   }
+
+  .research-article {
+    max-width: 780px;
+    padding-top: 55px;
+  }
+
+  .research-title {
+    font-size: clamp(38px, 5vw, 54px);
+  }
 }
 
-/* ==========================================
-   MOBILE
-========================================== */
+/* MOBILE */
 
 @media (max-width: 680px) {
 
@@ -487,14 +559,10 @@ button:focus-visible {
     letter-spacing: 3px;
   }
 
-  /* Single-column project layout */
-
   .work-grid {
     grid-template-columns: 1fr;
     row-gap: 30px;
   }
-
-  /* Remove desktop/tablet borders */
 
   .work-item,
   .work-item:nth-child(odd),
@@ -505,8 +573,6 @@ button:focus-visible {
     padding: 0;
     border: 0;
   }
-
-  /* Horizontal separators */
 
   .work-item:not(:first-child) {
     border-top: 1px solid var(--line);
@@ -532,6 +598,52 @@ button:focus-visible {
     padding: 60px 0 40px;
   }
 
+  .research-article {
+    padding: 45px 0 75px;
+  }
+
+  .research-back {
+    margin-bottom: 40px;
+    font-size: 15px;
+  }
+
+  .research-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .research-title {
+    font-size: 37px;
+    line-height: 1.12;
+    letter-spacing: -1px;
+  }
+
+  .research-title br {
+    display: none;
+  }
+
+  .research-subtitle {
+    margin: 20px 0 30px;
+    font-size: 17px;
+  }
+
+  .research-figure {
+    margin-bottom: 45px;
+  }
+
+  .research-section {
+    margin-bottom: 40px;
+  }
+
+  .research-section h2 {
+    font-size: 25px;
+  }
+
+  .research-section p {
+    font-size: 17px;
+    line-height: 1.65;
+  }
+
   .footer {
     flex-direction: column;
     align-items: flex-start;
@@ -550,5 +662,4 @@ button:focus-visible {
   .work-arrow {
     transition: none;
   }
-
 }
