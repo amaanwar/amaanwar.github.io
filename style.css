@@ -1,17 +1,26 @@
 
 /* =========================================
-   GLOBAL STYLES
+   AMA ANWAR — BIOMEDICAL ENGINEERING
+   EDITORIAL PORTFOLIO
+========================================= */
+
+
+/* =========================================
+   GLOBAL COLORS
 ========================================= */
 
 :root {
-  --bg: #F8FAFC;
-  --surface: #FFFFFF;
-  --ink: #26344A;
-  --muted: #617187;
-  --accent: #426B96;
-  --line: #DEE6EF;
-  --soft: #EAF0F7;
+  --bg: #fcf8f5;
+  --ink: #171717;
+  --accent: #123c70;
+  --muted: #344b60;
+  --line: #d0cecd;
 }
+
+
+/* =========================================
+   GLOBAL STYLES
+========================================= */
 
 * {
   box-sizing: border-box;
@@ -25,8 +34,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 16px/1.7 system-ui, -apple-system,
-    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 a {
@@ -36,17 +44,13 @@ a {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 4px;
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
 }
 
 .container {
-  width: min(1080px, calc(100% - 48px));
-  margin: auto;
-}
-
-.narrow {
-  max-width: 750px;
+  width: min(1368px, calc(100% - 11%));
+  margin-inline: auto;
 }
 
 
@@ -55,45 +59,40 @@ button:focus-visible {
 ========================================= */
 
 .site-header {
-  position: sticky;
-  top: 0;
-  background: rgba(248, 250, 252, 0.96);
   border-bottom: 1px solid var(--line);
-  z-index: 5;
 }
 
 .nav {
+  min-height: 82px;
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  min-height: 75px;
+  align-items: center;
+  gap: 24px;
 }
 
 .brand {
-  font-weight: 800;
-  font-size: 1.15rem;
-  letter-spacing: -0.03em;
+  font-size: clamp(1.8rem, 2.75vw, 2.65rem);
+  line-height: 1;
+  white-space: nowrap;
+  letter-spacing: -0.035em;
 }
 
-.dot,
-.accent {
+.dot {
   color: var(--accent);
 }
 
 .nav-links {
   display: flex;
-  gap: 30px;
+  align-items: center;
+  gap: clamp(20px, 3.2vw, 48px);
 }
 
-.nav-links a,
-.footer a {
-  font-size: 0.93rem;
-  color: var(--muted);
+.nav-links a {
+  font-size: clamp(1rem, 1.45vw, 1.42rem);
 }
 
 .nav-links a:hover,
-.footer a:hover,
-.text-link:hover {
+.footer a:hover {
   color: var(--accent);
 }
 
@@ -107,246 +106,175 @@ button:focus-visible {
 ========================================= */
 
 .hero {
-  padding: 145px 0 155px;
-}
-
-.eyebrow {
-  color: var(--accent);
-  font-size: 0.78rem;
-  font-weight: 750;
-  letter-spacing: 0.14em;
+  padding: 39px 0 44px;
 }
 
 .hero h1 {
-  font-size: clamp(3rem, 8vw, 5.8rem);
-  line-height: 1.1;
-  letter-spacing: -0.055em;
-  margin: 18px 0 24px;
-}
-
-.lead {
-  max-width: 650px;
-  font-size: 1.3rem;
-  color: var(--muted);
-}
-
-.actions {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-top: 32px;
-}
-
-.button {
-  display: inline-block;
-  padding: 12px 22px;
-  background: var(--accent);
-  color: #FFFFFF;
-  border-radius: 8px;
-  font-weight: 650;
-}
-
-.button.secondary {
-  background: transparent;
-  color: var(--accent);
-  border: 1px solid var(--accent);
-}
-
-.button:hover {
-  filter: brightness(0.9);
-}
-
-
-/* =========================================
-   SECTIONS & TYPOGRAPHY
-========================================= */
-
-.section {
-  padding: 95px 0;
-  scroll-margin-top: 75px;
-}
-
-.alt {
-  background: var(--soft);
-}
-
-h2 {
-  font-size: clamp(2rem, 5vw, 2.8rem);
-  line-height: 1.2;
-  letter-spacing: -0.04em;
-  margin: 10px 0 25px;
-}
-
-h3 {
-  font-size: 1.25rem;
-  margin: 6px 0 10px;
-}
-
-p {
   margin: 0 0 18px;
+  font-size: clamp(2.8rem, 4.45vw, 4.35rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 0.99;
 }
 
-.section p:not(.eyebrow):not(.card-label) {
-  color: var(--muted);
-}
-
-
-/* =========================================
-   CARD GRID
-========================================= */
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.card {
-  background: var(--surface);
-  padding: 30px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-}
-
-
-/* =========================================
-   PHOTO CARDS
-========================================= */
-
-.photo-card {
-  display: block;
-  overflow: hidden;
-  padding: 0;
-  text-decoration: none;
-  color: inherit;
-  border-radius: 14px;
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.card-image {
-  display: block;
-  width: 100%;
-  height: 260px;
-  object-fit: cover;
-  object-position: center;
-  transition: transform 0.4s ease;
-}
-
-.card-content {
-  padding: 24px;
-}
-
-.card-content h3 {
-  margin: 8px 0 12px;
-}
-
-.card-content p {
-  line-height: 1.6;
-}
-
-.card-label {
-  font-size: 0.8rem;
+.hero h1 em {
   color: var(--accent);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  font-weight: 400;
 }
 
-.card-arrow {
-  display: inline-block;
-  margin-top: 16px;
-  font-size: 0.9rem;
-  font-weight: 600;
+.intro {
+  max-width: 810px;
+  font-size: clamp(1.15rem, 1.58vw, 1.52rem);
+  line-height: 1.13;
+  letter-spacing: -0.012em;
+  margin: 22px 0 24px;
 }
 
 
 /* =========================================
-   CARD STATUS LABELS
+   HERO LINKS
 ========================================= */
 
-.card-content .card-meta {
+.hero-links {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 12px;
+  gap: 72px;
 }
-
-.card-content .card-meta .card-label {
-  margin: 0;
-}
-
-.card-content .status {
-  display: inline-flex;
-  align-items: center;
-  padding: 5px 12px;
-  border-radius: 999px;
-  font-size: 0.72rem;
-  font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: 0.01em;
-  white-space: nowrap;
-}
-
-/* Ongoing - soft mint green */
-.card-content .status.status-ongoing {
-  background-color: #E0F0E8;
-  color: #32755B;
-}
-
-/* Completed - powder blue */
-.card-content .status.status-completed {
-  background-color: #DFEAF8;
-  color: #365F91;
-}
-
-/* In the Making - soft champagne */
-.card-content .status.status-progress {
-  background-color: #FFF0D8;
-  color: #916A2C;
-}
-
-
-/* =========================================
-   CARD HOVER EFFECTS
-========================================= */
-
-.photo-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 30px rgba(38, 52, 74, 0.10);
-}
-
-.photo-card:hover .card-image {
-  transform: scale(1.04);
-}
-
-.photo-card:focus-visible {
-  outline: 3px solid currentColor;
-  outline-offset: 4px;
-}
-
-
-/* =========================================
-   LINKS & CONTACT
-========================================= */
 
 .text-link {
-  color: var(--accent);
-  font-weight: 650;
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  width: max-content;
+  border-bottom: 1px solid #7d7d7d;
+  padding-bottom: 7px;
+  font-size: clamp(1.2rem, 1.65vw, 1.6rem);
 }
 
-.contact-links {
-  display: flex;
-  gap: 22px;
-  flex-wrap: wrap;
+.text-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
-.contact-links a {
+.primary-link {
   color: var(--accent);
-  font-weight: 700;
+  border-color: var(--accent);
+}
+
+
+/* =========================================
+   SELECTED WORK
+========================================= */
+
+.selected-work {
+  border-top: 1px solid var(--line);
+  padding-top: 29px;
+}
+
+.selected-work h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.94rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin: 0 0 21px;
+}
+
+
+/* =========================================
+   PROJECT GRID
+========================================= */
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+
+.work-item {
+  display: block;
+  min-width: 0;
+  padding-right: 40px;
+}
+
+.work-item + .work-item {
+  border-left: 1px solid var(--line);
+  padding-left: 43px;
+}
+
+.work-item:last-child {
+  padding-right: 0;
+}
+
+
+/* =========================================
+   PROJECT IMAGES
+========================================= */
+
+.work-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* =========================================
+   PROJECT TITLES
+========================================= */
+
+.work-item h3 {
+  font-size: clamp(1.4rem, 2.05vw, 1.95rem);
+  font-weight: 400;
+  letter-spacing: -0.038em;
+  line-height: 1.05;
+  margin: 14px 0 12px;
+}
+
+.work-meta {
+  font: 400 0.91rem/1.4 Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.19em;
+  color: var(--muted);
+  margin: 0 0 9px;
+}
+
+.work-meta span {
+  margin-inline: 4px;
+}
+
+
+/* =========================================
+   PROJECT ARROWS & HOVER
+========================================= */
+
+.work-arrow {
+  display: block;
+  font: 2rem/1 Georgia, serif;
+  color: var(--accent);
+  transition: transform 0.2s ease;
+}
+
+.work-item:hover .work-arrow {
+  transform: translateX(7px);
+}
+
+.work-item:hover h3 {
+  color: var(--accent);
+}
+
+
+/* =========================================
+   WRITING SECTION
+========================================= */
+
+.bottom-links {
+  padding: 85px 0 55px;
+}
+
+.bottom-links .text-link {
+  font-size: 1.15rem;
 }
 
 
@@ -356,25 +284,66 @@ p {
 
 .footer {
   border-top: 1px solid var(--line);
-  padding: 28px 0;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.footer .container {
+  padding: 24px 0 30px;
   display: flex;
   justify-content: space-between;
   gap: 20px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
 }
 
 
 /* =========================================
-   RESPONSIVE DESIGN
+   TABLET RESPONSIVE DESIGN
 ========================================= */
 
-@media (max-width: 640px) {
+@media (max-width: 900px) {
+
+  .container {
+    width: calc(100% - 64px);
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .work-item {
+    padding-right: 20px;
+  }
+
+  .work-item + .work-item {
+    padding-left: 20px;
+  }
+
+  .work-item img {
+    height: 130px;
+  }
+
+  .work-meta {
+    font-size: 0.72rem;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 680px) {
+
+  .container {
+    width: calc(100% - 38px);
+  }
 
   .nav {
+    min-height: 70px;
     flex-wrap: wrap;
   }
 
@@ -382,18 +351,20 @@ p {
     display: block;
     background: none;
     border: 1px solid var(--line);
-    border-radius: 7px;
+    border-radius: 3px;
     padding: 7px 12px;
     color: var(--ink);
-    font: inherit;
+    font: 1rem Georgia, serif;
+    cursor: pointer;
   }
 
   .nav-links {
     display: none;
     flex-basis: 100%;
     flex-direction: column;
-    gap: 12px;
-    padding: 12px 0 20px;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 20px;
   }
 
   .nav-links.open {
@@ -401,35 +372,76 @@ p {
   }
 
   .hero {
-    padding: 100px 0;
+    padding: 60px 0 55px;
   }
 
-  .section {
-    padding: 70px 0;
+  .hero h1 {
+    font-size: clamp(2.3rem, 9vw, 3.5rem);
+    line-height: 1.07;
   }
 
-  .lead {
-    font-size: 1.1rem;
+  .hero h1 br {
+    display: none;
   }
 
-}
+  .intro {
+    font-size: 1.15rem;
+    line-height: 1.4;
+    margin-top: 25px;
+  }
 
-@media (max-width: 700px) {
+  .hero-links {
+    gap: 25px;
+  }
 
-  .cards {
+  .text-link {
+    font-size: 1.12rem;
+  }
+
+  .work-grid {
     grid-template-columns: 1fr;
+    gap: 30px;
   }
 
-  .card-image {
-    height: 220px;
+  .work-item,
+  .work-item + .work-item,
+  .work-item:last-child {
+    padding: 0;
+    border-left: 0;
+  }
+
+  .work-item + .work-item {
+    border-top: 1px solid var(--line);
+    padding-top: 28px;
+  }
+
+  .work-item img {
+    height: auto;
+    aspect-ratio: 2.6 / 1;
+  }
+
+  .work-item h3 {
+    font-size: 1.7rem;
+  }
+
+  .footer {
+    flex-direction: column;
   }
 
 }
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
-  .photo-card,
-  .card-image {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .work-arrow {
     transition: none;
   }
 
