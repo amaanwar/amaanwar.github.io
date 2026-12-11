@@ -663,3 +663,650 @@ button:focus-visible {
     transition: none;
   }
 }
+
+
+/* ==========================================
+   ICAP — TECHNICAL RESEARCH REPORT
+   Screenshot-matched layout
+========================================== */
+
+.icap-report {
+  max-width: 1368px;
+  padding-bottom: 35px;
+}
+
+/* ACTIVE NAVIGATION */
+
+.nav-links .icap-active {
+  color: var(--navy);
+  border-bottom: 2px solid var(--navy);
+  padding-bottom: 12px;
+}
+
+/* HERO */
+
+.icap-report-hero {
+  padding: 38px 0 30px;
+}
+
+.icap-overline {
+  margin: 0 0 17px;
+  color: #092b80;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.6px;
+  line-height: 1.5;
+}
+
+.icap-report-hero h1 {
+  max-width: 1000px;
+  margin: 0 0 12px;
+  font-family: var(--serif);
+  font-size: clamp(38px, 4vw, 51px);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -1.1px;
+  color: #101629;
+}
+
+.icap-report-intro {
+  max-width: 830px;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.27;
+  color: #141924;
+}
+
+/* NUMBERED SECTIONS */
+
+.icap-report-section {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  gap: 35px;
+  border-top: 1px solid #c8cbd1;
+  padding: 25px 0 30px;
+}
+
+.icap-section-label {
+  display: grid;
+  grid-template-columns: 37px minmax(0, 1fr);
+  align-items: start;
+  gap: 17px;
+}
+
+.icap-section-number {
+  padding-top: 5px;
+  color: #092b80;
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.2;
+}
+
+.icap-section-label h2 {
+  margin: 0;
+  color: #101629;
+  font-family: var(--serif);
+  font-size: clamp(27px, 2.7vw, 36px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.7px;
+}
+
+.icap-section-body {
+  min-width: 0;
+}
+
+/* PROBLEM & IMPLICATIONS */
+
+.icap-problem-body,
+.icap-implications-body {
+  border-left: 1px solid #aeb5c2;
+  padding-left: 38px;
+}
+
+.icap-problem-body p,
+.icap-implications-body p {
+  max-width: 790px;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.35;
+  color: #171c2a;
+}
+
+/* EXPERIMENTAL DESIGN */
+
+.icap-design-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.icap-design-card {
+  min-width: 0;
+  min-height: 158px;
+  padding: 18px 20px;
+  background: #f3f1ef;
+  border-radius: 9px;
+}
+
+.icap-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #092b80;
+}
+
+.icap-card-heading svg {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.icap-card-heading h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.icap-design-card p {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 15px;
+  line-height: 1.28;
+  color: #171c2a;
+}
+
+/* LABORATORY WORKFLOW */
+
+.icap-small-heading {
+  margin: -4px 0 12px;
+  color: #111b35;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.icap-lab-workflow {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr) 25px
+    minmax(0, 1fr) 25px
+    minmax(0, 1fr) 25px
+    minmax(0, 1fr) 25px
+    minmax(0, 1fr);
+  gap: 3px;
+  align-items: start;
+  text-align: center;
+}
+
+.icap-lab-step {
+  min-width: 0;
+}
+
+.icap-lab-illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 102px;
+}
+
+.icap-lab-illustration svg {
+  width: 100%;
+  max-width: 100px;
+  height: 100px;
+}
+
+.icap-workflow-arrow {
+  padding-top: 43px;
+  color: #111b35;
+  font-family: var(--serif);
+  font-size: 25px;
+}
+
+.icap-lab-step h4 {
+  margin: 3px 0 2px;
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.18;
+}
+
+.icap-lab-step p {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+/* RESULTS */
+
+.icap-results-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.icap-result-figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.icap-result-figure h3 {
+  min-height: 25px;
+  margin: 0 0 15px;
+  color: #111b35;
+  font-family: var(--serif);
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ACCURACY CHART */
+
+.icap-vertical-chart {
+  display: grid;
+  grid-template-columns: 35px minmax(0, 1fr);
+  gap: 8px;
+  height: 177px;
+}
+
+.icap-y-axis,
+.icap-group-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 150px;
+  padding-top: 0;
+  color: #171c2a;
+  font-family: var(--sans);
+  font-size: 11px;
+  text-align: right;
+}
+
+.icap-vertical-bars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  height: 177px;
+  border-bottom: 0;
+}
+
+.icap-bar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.icap-bar-value {
+  height: 21px;
+  color: #101629;
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.icap-bar-area {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  height: 129px;
+  border-bottom: 1px solid #8d96a2;
+}
+
+.icap-bar {
+  width: 100%;
+  background: #123c70;
+}
+
+.icap-bar-name {
+  padding-top: 7px;
+  font-family: var(--serif);
+  font-size: 13px;
+}
+
+/* GRAM-POSITIVE / GRAM-NEGATIVE CHART */
+
+.icap-chart-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  margin: -5px 0 9px;
+  font-family: var(--serif);
+  font-size: 11px;
+}
+
+.icap-chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.icap-chart-legend i {
+  display: inline-block;
+  width: 13px;
+  height: 11px;
+}
+
+.icap-legend-light {
+  background: #b5cde4;
+}
+
+.icap-legend-dark {
+  background: #123c70;
+}
+
+.icap-group-chart {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 8px;
+}
+
+.icap-group-axis {
+  height: 129px;
+}
+
+.icap-group-plot {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.icap-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.icap-group-bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+  height: 129px;
+  border-bottom: 1px solid #8d96a2;
+}
+
+.icap-group-bar {
+  width: 36%;
+}
+
+.icap-group-bar.light {
+  background: #b5cde4;
+}
+
+.icap-group-bar.dark {
+  background: #123c70;
+}
+
+.icap-group > span {
+  padding-top: 7px;
+  font-family: var(--serif);
+  font-size: 13px;
+}
+
+.icap-data-note {
+  margin: 12px 0 0;
+  color: #667080;
+  font-family: var(--sans);
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+/* SUMMARY METRICS */
+
+.icap-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 30px;
+  padding: 15px 8px;
+  background: #f3f1ef;
+  border-radius: 9px;
+}
+
+.icap-metric {
+  min-width: 0;
+  padding: 0 18px;
+  border-right: 1px solid #b9bec7;
+}
+
+.icap-metric:last-child {
+  border-right: 0;
+}
+
+.icap-metric strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #092b80;
+  font-family: var(--serif);
+  font-size: clamp(20px, 2.4vw, 31px);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.icap-metric p {
+  margin: 0;
+  color: #171c2a;
+  font-family: var(--serif);
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+/* VALIDATION */
+
+.icap-validation {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0 0 0 7px;
+  list-style: none;
+}
+
+.icap-validation li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.icap-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 21px;
+  height: 21px;
+  flex: 0 0 21px;
+  border-radius: 50%;
+  background: #194789;
+  color: #fff;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* BOTTOM LINK */
+
+.icap-report-bottom {
+  border-top: 1px solid var(--line);
+  padding: 25px 0 45px;
+}
+
+.icap-report-bottom a {
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 16px;
+}
+
+.icap-report-bottom a:hover {
+  text-decoration: underline;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+  .icap-report-section {
+    grid-template-columns: 205px minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .icap-section-label {
+    grid-template-columns: 30px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .icap-section-label h2 {
+    font-size: 29px;
+  }
+
+  .icap-design-cards {
+    gap: 10px;
+  }
+
+  .icap-design-card {
+    padding: 14px;
+  }
+
+  .icap-card-heading {
+    gap: 7px;
+  }
+
+  .icap-card-heading h3 {
+    font-size: 17px;
+  }
+
+  .icap-card-heading svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .icap-results-grid {
+    gap: 18px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+
+  .icap-report-hero {
+    padding: 36px 0 32px;
+  }
+
+  .icap-overline {
+    font-size: 10px;
+    letter-spacing: 1.8px;
+  }
+
+  .icap-report-hero h1 {
+    font-size: clamp(33px, 7vw, 43px);
+  }
+
+  .icap-report-hero h1 br {
+    display: none;
+  }
+
+  .icap-report-intro {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .icap-report-section {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 28px 0 34px;
+  }
+
+  .icap-section-label {
+    grid-template-columns: 30px 1fr;
+    gap: 12px;
+  }
+
+  .icap-section-label h2 {
+    font-size: 31px;
+  }
+
+  .icap-section-label h2 br {
+    display: none;
+  }
+
+  .icap-problem-body,
+  .icap-implications-body {
+    padding-left: 18px;
+  }
+
+  .icap-design-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .icap-design-card {
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .icap-lab-workflow {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .icap-workflow-arrow {
+    display: none;
+  }
+
+  .icap-lab-illustration {
+    height: 75px;
+  }
+
+  .icap-lab-illustration svg {
+    height: 75px;
+  }
+
+  .icap-lab-step h4 {
+    font-size: 11px;
+  }
+
+  .icap-lab-step p {
+    font-size: 10px;
+  }
+
+  .icap-results-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .icap-metrics {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .icap-metric {
+    padding: 0 0 15px;
+    border-right: 0;
+    border-bottom: 1px solid #b9bec7;
+  }
+
+  .icap-metric:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .icap-metric strong {
+    font-size: 27px;
+  }
+
+  .icap-validation li {
+    font-size: 15px;
+  }
+}
+
