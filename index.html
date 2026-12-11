@@ -10,7 +10,7 @@
 
   <title>Ama Anwar | Biomedical Engineer</title>
 
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <script src="script.js" defer></script>
 </head>
 
@@ -47,21 +47,21 @@
   <main class="container">
 
     <!-- HERO SECTION -->
-    <section class="hero" id="home">
+    <section class="hero" id="home" aria-labelledby="hero-title">
 
-      <h1>
+      <h1 id="hero-title">
         Biomedical engineer<br>
         interested in how things work<br>
         <em>and why they matter.</em>
       </h1>
 
       <p class="intro">
-        I'm a biomedical engineer trained at Columbia University,
-        with experience spanning computational imaging,
-        medical device development, and global health research.
-        I'm interested in understanding biological systems,
-        developing technologies that address clinical challenges,
-        and exploring ideas across disciplines.
+        I’m a biomedical engineer trained at Columbia University,
+        with experience spanning computational imaging, medical
+        device development, and global health research. I’m
+        interested in understanding biological systems, developing
+        technologies that address clinical challenges, and exploring
+        ideas across disciplines.
       </p>
 
       <div class="hero-links">
@@ -82,9 +82,12 @@
 
 
     <!-- SELECTED WORK -->
-    <section class="selected-work" id="research">
+    <section
+      class="selected-work"
+      id="research"
+      aria-labelledby="selected-heading">
 
-      <h2>Selected Work</h2>
+      <h2 id="selected-heading">Selected work</h2>
 
       <div class="work-grid" id="projects">
 
@@ -168,7 +171,10 @@
 
 
     <!-- WRITING -->
-    <section class="bottom-links" id="writing">
+    <section
+      class="bottom-links"
+      id="writing"
+      aria-label="Writing">
 
       <a class="text-link" href="about.html">
         Writing &amp; other interests
