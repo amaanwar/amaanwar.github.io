@@ -4,13 +4,13 @@
 ========================================= */
 
 :root {
-  --bg: #fbfaf8;
-  --surface: #fff;
-  --ink: #222b35;
-  --muted: #5c6874;
-  --accent: #316b68;
-  --line: #e4e8e6;
-  --soft: #f1f5f2;
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --ink: #26344A;
+  --muted: #617187;
+  --accent: #426B96;
+  --line: #DEE6EF;
+  --soft: #EAF0F7;
 }
 
 * {
@@ -57,7 +57,7 @@ button:focus-visible {
 .site-header {
   position: sticky;
   top: 0;
-  background: rgba(251, 250, 248, 0.96);
+  background: rgba(248, 250, 252, 0.96);
   border-bottom: 1px solid var(--line);
   z-index: 5;
 }
@@ -141,7 +141,7 @@ button:focus-visible {
   display: inline-block;
   padding: 12px 22px;
   background: var(--accent);
-  color: #fff;
+  color: #FFFFFF;
   border-radius: 8px;
   font-weight: 650;
 }
@@ -290,24 +290,24 @@ p {
   letter-spacing: 0.01em;
   white-space: nowrap;
 }
-/* Ongoing - fresh sage green */
+
+/* Ongoing - soft mint green */
 .card-content .status.status-ongoing {
-  background-color: #ddf3e4;
-  color: #247a48;
+  background-color: #E0F0E8;
+  color: #32755B;
 }
 
-/* Completed - soft periwinkle blue */
+/* Completed - powder blue */
 .card-content .status.status-completed {
-  background-color: #e1e9ff;
-  color: #385eb0;
+  background-color: #DFEAF8;
+  color: #365F91;
 }
 
-/* In the Making - warm golden yellow */
+/* In the Making - soft champagne */
 .card-content .status.status-progress {
-  background-color: #fff0c7;
-  color: #966400;
+  background-color: #FFF0D8;
+  color: #916A2C;
 }
-
 
 
 /* =========================================
@@ -316,7 +316,7 @@ p {
 
 .photo-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 12px 30px rgba(38, 52, 74, 0.10);
 }
 
 .photo-card:hover .card-image {
