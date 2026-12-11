@@ -1,4 +1,9 @@
 
+/* ==========================================
+   AMA ANWAR — EDITORIAL PORTFOLIO
+   Refined Typography Edition
+========================================== */
+
 :root {
   --bg: #fcf9f6;
   --ink: #171717;
@@ -61,11 +66,15 @@ button:focus-visible {
 .brand {
   margin-top: 15px;
   font-family: var(--serif);
-  font-size: 42px;
+  font-size: 39px;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: -1.8px;
+  letter-spacing: 0.2px;
   white-space: nowrap;
+}
+
+.last-name {
+  margin-left: 5px;
 }
 
 .dot {
@@ -81,10 +90,10 @@ button:focus-visible {
 
 .nav-links a {
   font-family: var(--serif);
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 400;
   line-height: 1;
-  letter-spacing: -0.6px;
+  letter-spacing: -0.4px;
 }
 
 .nav-links a:hover,
@@ -106,10 +115,10 @@ button:focus-visible {
 .hero h1 {
   margin: 0;
   font-family: var(--serif);
-  font-size: 64px;
+  font-size: 60px;
   font-weight: 400;
   line-height: 1.035;
-  letter-spacing: -2.3px;
+  letter-spacing: -1.8px;
 }
 
 .hero h1 em {
@@ -120,11 +129,11 @@ button:focus-visible {
 
 .intro {
   max-width: 800px;
-  margin: 20px 0 0;
+  margin: 22px 0 0;
   font-family: var(--serif);
-  font-size: 22.5px;
+  font-size: 21px;
   font-weight: 400;
-  line-height: 1.22;
+  line-height: 1.3;
   letter-spacing: -0.2px;
 }
 
@@ -135,7 +144,7 @@ button:focus-visible {
   align-items: center;
   flex-wrap: wrap;
   gap: 74px;
-  margin-top: 24px;
+  margin-top: 25px;
 }
 
 .text-link {
@@ -146,10 +155,10 @@ button:focus-visible {
   padding-bottom: 6px;
   border-bottom: 1px solid #888;
   font-family: var(--serif);
-  font-size: 25px;
+  font-size: 23px;
   font-weight: 400;
   line-height: 1.1;
-  letter-spacing: -0.5px;
+  letter-spacing: -0.4px;
 }
 
 .primary-link {
@@ -172,7 +181,7 @@ button:focus-visible {
 .selected-work h2 {
   margin: 0 0 22px;
   font-family: var(--sans);
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: 4px;
@@ -214,10 +223,10 @@ button:focus-visible {
 .work-item h3 {
   margin: 14px 0;
   font-family: var(--serif);
-  font-size: 30px;
+  font-size: 28px;
   font-weight: 400;
-  line-height: 1.05;
-  letter-spacing: -0.9px;
+  line-height: 1.08;
+  letter-spacing: -0.7px;
 }
 
 /* PROJECT LABELS */
@@ -226,10 +235,10 @@ button:focus-visible {
   margin: 0 0 12px;
   color: var(--muted);
   font-family: var(--sans);
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 400;
   line-height: 1.3;
-  letter-spacing: 2.7px;
+  letter-spacing: 2.5px;
   text-transform: uppercase;
 }
 
@@ -309,11 +318,11 @@ button:focus-visible {
   }
 
   .hero h1 {
-    font-size: clamp(43px, 5.2vw, 64px);
+    font-size: clamp(43px, 5.2vw, 60px);
   }
 
   .intro {
-    font-size: 20px;
+    font-size: 19px;
   }
 
   .work-item {
@@ -351,7 +360,11 @@ button:focus-visible {
 
   .brand {
     margin-top: 0;
-    font-size: 33px;
+    font-size: 31px;
+  }
+
+  .last-name {
+    margin-left: 4px;
   }
 
   .menu-toggle {
@@ -389,9 +402,9 @@ button:focus-visible {
   }
 
   .hero h1 {
-    font-size: clamp(37px, 9vw, 52px);
+    font-size: clamp(35px, 8.5vw, 48px);
     line-height: 1.08;
-    letter-spacing: -1.3px;
+    letter-spacing: -1.1px;
   }
 
   .hero h1 br {
@@ -401,8 +414,8 @@ button:focus-visible {
   .intro {
     max-width: 100%;
     margin-top: 24px;
-    font-size: 17px;
-    line-height: 1.45;
+    font-size: 16px;
+    line-height: 1.5;
   }
 
   .hero-links {
@@ -411,7 +424,7 @@ button:focus-visible {
   }
 
   .text-link {
-    font-size: 19px;
+    font-size: 18px;
   }
 
   .selected-work {
@@ -447,7 +460,7 @@ button:focus-visible {
   }
 
   .work-item h3 {
-    font-size: 28px;
+    font-size: 26px;
   }
 
   .work-meta {
@@ -475,70 +488,5 @@ button:focus-visible {
 
   .work-arrow {
     transition: none;
-  }
-}
-
-
-/* REFINED TYPOGRAPHY */
-
-/* Website name */
-.brand {
-  font-size: 39px;
-  letter-spacing: 0.2px;
-  word-spacing: 7px;
-}
-
-/* Navigation */
-.nav-links a {
-  font-size: 20px;
-}
-
-/* Main headline */
-.hero h1 {
-  font-size: 60px;
-  letter-spacing: -1.8px;
-}
-
-/* Introduction */
-.intro {
-  font-size: 21px;
-  line-height: 1.3;
-}
-
-/* Hero links */
-.text-link {
-  font-size: 23px;
-}
-
-/* Project titles */
-.work-item h3 {
-  font-size: 28px;
-}
-
-/* Project labels */
-.work-meta {
-  font-size: 13px;
-}
-
-/* Keep typography responsive */
-@media (max-width: 680px) {
-  .brand {
-    font-size: 31px;
-  }
-
-  .hero h1 {
-    font-size: clamp(35px, 8.5vw, 48px);
-  }
-
-  .intro {
-    font-size: 16px;
-  }
-
-  .text-link {
-    font-size: 18px;
-  }
-
-  .work-item h3 {
-    font-size: 26px;
   }
 }
